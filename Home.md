@@ -27,3 +27,8 @@ I'll keep on writing the illustrations, share performance data and write an arti
 
 Sanket.
 
+***
+
+# Articles List
+1. [Exp1 Scaling a Multi Threaded Counter](https://github.com/sanketcp/Parallel_Programming_Illustrations/wiki/Exp1-Scaling-a-Multi-Threaded-Counter)
+
