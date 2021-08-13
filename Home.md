@@ -23,7 +23,7 @@ I'll try to use small "Hello World" kind of programs for the illustrations of pe
 - Intel PCM
 - Other system tools
 
-I'll keep on writing the illustrations, share performance data and write an article as I get some free time.
+I'll keep on writing the illustrations, share performance data and write an article providing the detailed analysis as I get some free time.
 
 Sanket.
 
